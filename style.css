@@ -1,0 +1,61 @@
+
+@font-face {
+    font-family:  "simple";
+    src: url(./fonts/Simple-Regular.ttf);
+} 
+    
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: center;
+    background-image: url(https://images.unsplash.com/photo-1524863479829-916d8e77f114?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+
+}
+.box{
+    margin-top:5%;
+    padding: 40px;
+   
+}
+
+.box h1{
+    font-size: 4rem;
+    margin-bottom: 20px;
+    font-weight: 900;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-transform: capitalize;
+    text-size-adjust: bolder;
+    color: rgb(61, 97, 61);
+}
+.box p{
+    font-size: 1.5rem;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+    text-size-adjust: bold;
+    color: rgb(12, 14, 12);
+    margin-bottom: 20px;
+    line-height: 1.6;
+    max-width: 900px; 
+    font-family: "simple";
+}
+.box button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: large;
+    font-weight: bold;
+    color: white;
+    background-color: rgb(61, 97, 61);
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
